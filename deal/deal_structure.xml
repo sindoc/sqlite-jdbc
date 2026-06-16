@@ -1,0 +1,252 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  FwdView × Nagarro — Deal Structure Dataset
+  Coordinate system: complex plane  z = r·e^(iθ)
+  Region [0,1] : T&M foundation phase  (commitment to invest)
+  Region [1,2] : Partner track phase    (proven value horizon)
+  entropy_seed = sqrt(2) ≈ 1.41421356  (threshold of ordered-to-complex behaviour)
+-->
+<deal_structure version="1.0">
+
+  <metadata>
+    <deal_id>FWDVIEW-NAGARRO-2025-001</deal_id>
+    <date>2025-06</date>
+    <parties>
+      <party role="independent_advisor">
+        <leverage>longstanding_relationship network_capital domain_expertise</leverage>
+      </party>
+      <party role="client">
+        <context>former_fwdview acquired_2024 data_governance_center_of_excellence nagarro_se</context>
+        <pressure>delivery_pressure face_saving market_urgency</pressure>
+      </party>
+    </parties>
+    <engagement_basis>time_and_material</engagement_basis>
+    <partner_track enabled="true" happy_path_defined="false" refinement_required="true"/>
+    <coordinate_system>
+      <!-- z = r · exp(i·θ) ; r real-valued distance from origin -->
+      <region id="foundation" r_min="0.0" r_max="1.0"
+              label="T&amp;M Phase — mutual commitment to invest"/>
+      <region id="growth"     r_min="1.0" r_max="2.0"
+              label="Partner Track — value demonstrated, horizon open"/>
+      <entropy_seed>1.4142135623730951</entropy_seed>
+    </coordinate_system>
+  </metadata>
+
+  <!--
+    Tracks map to angular sectors.
+    MGT [  0°, 90°)  Management / contractual
+    TEC [ 90°,180°)  Technical / architecture
+    GOV [180°,270°)  Governance / policy
+    STR [270°,360°)  Strategic / market
+  -->
+  <tracks>
+    <track id="MGT" label="Management"  theta_start_deg="0"   theta_end_deg="90"  color="#2E86AB"/>
+    <track id="TEC" label="Technical"   theta_start_deg="90"  theta_end_deg="180" color="#A23B72"/>
+    <track id="GOV" label="Governance"  theta_start_deg="180" theta_end_deg="270" color="#F18F01"/>
+    <track id="STR" label="Strategic"   theta_start_deg="270" theta_end_deg="360" color="#C73E1D"/>
+  </tracks>
+
+  <deliverables>
+
+    <!-- ═══════════════════════════════════════════
+         FOUNDATION PHASE  r ∈ (0, 1)
+         T&M commitments / first hard deliverables
+         ═══════════════════════════════════════════ -->
+
+    <!-- Management track -->
+    <deliverable id="MGT-F01" track="MGT" phase="foundation">
+      <name>T&amp;M Engagement Contract</name>
+      <description>Master services agreement — time-material basis, clear exit clauses, individual-named schedule</description>
+      <r>0.25</r>
+      <theta_deg>15</theta_deg>
+      <weight>0.95</weight>          <!-- delivery confidence -->
+      <fractal_depth>3</fractal_depth>
+      <fractal_scale>0.55</fractal_scale>
+      <fractal_delta_deg>22</fractal_delta_deg>
+      <partner_path_contribution>0.15</partner_path_contribution>
+      <unique_value>individual_contract_uniqueness</unique_value>
+    </deliverable>
+
+    <deliverable id="MGT-F02" track="MGT" phase="foundation">
+      <name>Stakeholder Alignment Map</name>
+      <description>Network leverage: former FwdView relationships mapped into Nagarro org topology</description>
+      <r>0.55</r>
+      <theta_deg>45</theta_deg>
+      <weight>0.80</weight>
+      <fractal_depth>2</fractal_depth>
+      <fractal_scale>0.45</fractal_scale>
+      <fractal_delta_deg>18</fractal_delta_deg>
+      <partner_path_contribution>0.12</partner_path_contribution>
+      <unique_value>longstanding_relationship_network</unique_value>
+    </deliverable>
+
+    <deliverable id="MGT-F03" track="MGT" phase="foundation">
+      <name>Change Management Framework</name>
+      <description>CoE positioning plan — CoE delivers face while building measurable outcomes</description>
+      <r>0.80</r>
+      <theta_deg>72</theta_deg>
+      <weight>0.70</weight>
+      <fractal_depth>2</fractal_depth>
+      <fractal_scale>0.40</fractal_scale>
+      <fractal_delta_deg>15</fractal_delta_deg>
+      <partner_path_contribution>0.10</partner_path_contribution>
+      <unique_value>domain_expertise_management_consulting</unique_value>
+    </deliverable>
+
+    <!-- Technical track -->
+    <deliverable id="TEC-F01" track="TEC" phase="foundation">
+      <name>Data Governance Architecture Blueprint</name>
+      <description>Technical reference architecture for FwdView CoE platform — authored artefact</description>
+      <r>0.35</r>
+      <theta_deg>105</theta_deg>
+      <weight>0.90</weight>
+      <fractal_depth>3</fractal_depth>
+      <fractal_scale>0.50</fractal_scale>
+      <fractal_delta_deg>20</fractal_delta_deg>
+      <partner_path_contribution>0.18</partner_path_contribution>
+      <unique_value>technical_contract_unique_deliverable</unique_value>
+    </deliverable>
+
+    <deliverable id="TEC-F02" track="TEC" phase="foundation">
+      <name>Metadata Management Specification</name>
+      <description>Canonical metadata schema and lineage tracking — executable spec</description>
+      <r>0.65</r>
+      <theta_deg>135</theta_deg>
+      <weight>0.75</weight>
+      <fractal_depth>2</fractal_depth>
+      <fractal_scale>0.45</fractal_scale>
+      <fractal_delta_deg>17</fractal_delta_deg>
+      <partner_path_contribution>0.13</partner_path_contribution>
+      <unique_value>technical_depth_data_governance</unique_value>
+    </deliverable>
+
+    <deliverable id="TEC-F03" track="TEC" phase="foundation">
+      <name>Data Quality Ruleset v1</name>
+      <description>Hardened DQ rules mapped to business domains — first production-grade artefact</description>
+      <r>0.88</r>
+      <theta_deg>162</theta_deg>
+      <weight>0.85</weight>
+      <fractal_depth>2</fractal_depth>
+      <fractal_scale>0.40</fractal_scale>
+      <fractal_delta_deg>14</fractal_delta_deg>
+      <partner_path_contribution>0.11</partner_path_contribution>
+      <unique_value>executable_technical_artefact</unique_value>
+    </deliverable>
+
+    <!-- Governance track -->
+    <deliverable id="GOV-F01" track="GOV" phase="foundation">
+      <name>Data Governance Charter</name>
+      <description>Formal charter — CoE mandate, RACI, operating model; authored by advisor</description>
+      <r>0.40</r>
+      <theta_deg>210</theta_deg>
+      <weight>0.88</weight>
+      <fractal_depth>3</fractal_depth>
+      <fractal_scale>0.52</fractal_scale>
+      <fractal_delta_deg>21</fractal_delta_deg>
+      <partner_path_contribution>0.16</partner_path_contribution>
+      <unique_value>governance_policy_authorship</unique_value>
+    </deliverable>
+
+    <deliverable id="GOV-F02" track="GOV" phase="foundation">
+      <name>Tooling Assessment Report</name>
+      <description>Vendor-neutral evaluation of governance tooling for Nagarro stack</description>
+      <r>0.72</r>
+      <theta_deg>248</theta_deg>
+      <weight>0.68</weight>
+      <fractal_depth>2</fractal_depth>
+      <fractal_scale>0.42</fractal_scale>
+      <fractal_delta_deg>16</fractal_delta_deg>
+      <partner_path_contribution>0.09</partner_path_contribution>
+      <unique_value>independent_advisory_credibility</unique_value>
+    </deliverable>
+
+    <!-- Strategic track -->
+    <deliverable id="STR-F01" track="STR" phase="foundation">
+      <name>Market Urgency Briefing</name>
+      <description>Competitive analysis crystallising external pressure; justifies investment now</description>
+      <r>0.30</r>
+      <theta_deg>300</theta_deg>
+      <weight>0.72</weight>
+      <fractal_depth>2</fractal_depth>
+      <fractal_scale>0.48</fractal_scale>
+      <fractal_delta_deg>19</fractal_delta_deg>
+      <partner_path_contribution>0.08</partner_path_contribution>
+      <unique_value>market_intelligence_network</unique_value>
+    </deliverable>
+
+    <!-- ═══════════════════════════════════════════
+         GROWTH PHASE  r ∈ (1, 2)
+         Partner track — crossing the unit circle
+         ═══════════════════════════════════════════ -->
+
+    <deliverable id="MGT-G01" track="MGT" phase="growth">
+      <name>Partner Track Agreement</name>
+      <description>Formalised equity/revenue-share structure; triggered by happy-path KPI gates</description>
+      <r>1.20</r>
+      <theta_deg>30</theta_deg>
+      <weight>1.00</weight>
+      <fractal_depth>3</fractal_depth>
+      <fractal_scale>0.35</fractal_scale>
+      <fractal_delta_deg>25</fractal_delta_deg>
+      <partner_path_contribution>0.25</partner_path_contribution>
+      <unique_value>partnership_contract_uniqueness</unique_value>
+    </deliverable>
+
+    <deliverable id="TEC-G01" track="TEC" phase="growth">
+      <name>Reference Implementation — DG Platform</name>
+      <description>Production-grade build of the architecture blueprint; referenceable client asset</description>
+      <r>1.50</r>
+      <theta_deg>120</theta_deg>
+      <weight>0.92</weight>
+      <fractal_depth>3</fractal_depth>
+      <fractal_scale>0.38</fractal_scale>
+      <fractal_delta_deg>22</fractal_delta_deg>
+      <partner_path_contribution>0.22</partner_path_contribution>
+      <unique_value>referenceable_technical_implementation</unique_value>
+    </deliverable>
+
+    <deliverable id="GOV-G01" track="GOV" phase="growth">
+      <name>CoE Operating Model — Steady State</name>
+      <description>Embedded governance model: measurable, operational, externally presentable</description>
+      <r>1.75</r>
+      <theta_deg>225</theta_deg>
+      <weight>0.95</weight>
+      <fractal_depth>2</fractal_depth>
+      <fractal_scale>0.32</fractal_scale>
+      <fractal_delta_deg>18</fractal_delta_deg>
+      <partner_path_contribution>0.20</partner_path_contribution>
+      <unique_value>steady_state_governance_model</unique_value>
+    </deliverable>
+
+    <deliverable id="STR-G01" track="STR" phase="growth">
+      <name>Co-developed Market Offering</name>
+      <description>Joint Nagarro-Advisor DG product/service to market; co-created IP</description>
+      <r>1.90</r>
+      <theta_deg>315</theta_deg>
+      <weight>0.98</weight>
+      <fractal_depth>2</fractal_depth>
+      <fractal_scale>0.30</fractal_scale>
+      <fractal_delta_deg>20</fractal_delta_deg>
+      <partner_path_contribution>0.28</partner_path_contribution>
+      <unique_value>co_created_ip_joint_gtm</unique_value>
+    </deliverable>
+
+  </deliverables>
+
+  <!--
+    Partner path KPI gates — to be refined bilaterally into measurable thresholds.
+    happy_path_threshold: weighted deliverable score needed to trigger partner terms.
+  -->
+  <partner_path>
+    <happy_path_threshold>0.80</happy_path_threshold>
+    <metrics>
+      <metric id="PM-01" type="functional">Governance charter adopted by 3+ business domains</metric>
+      <metric id="PM-02" type="technical">Data quality baseline established, trending +10% QoQ</metric>
+      <metric id="PM-03" type="management">T&amp;M contract renewed minimum once without renegotiation</metric>
+      <metric id="PM-04" type="strategic">At least one referenceable external client established</metric>
+      <metric id="PM-05" type="financial">Blended utilisation rate ≥70% over 6-month rolling window</metric>
+    </metrics>
+    <note>Happy path and partner terms require further bilateral refinement into hard KPIs</note>
+  </partner_path>
+
+</deal_structure>
